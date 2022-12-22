@@ -1,1 +1,7 @@
 ### Final Project of Masa QA Course
+
+## Software under testing (SUT):
+
+Detailed decomposition of the list of functions is in the mind map:
+
+## The list of priority functions and components that are involved in the work:
