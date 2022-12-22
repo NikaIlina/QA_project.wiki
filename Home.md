@@ -2,9 +2,10 @@
 
 ## Software under testing (SUT):
 
-Detailed decomposition of the list of functions is in the mind map:
+Detailed decomposition of the list of functions is in the mind map:[MindMap](https://drive.google.com/file/d/1LshOS5fKYRT2_ZpD0HQLjEnk2HTvYYg_/view?usp=share_link)
 
 ## The list of priority functions and components that are involved in the work:
+
 
 ## 3 most important required types of testing:
 1. Functional testing
