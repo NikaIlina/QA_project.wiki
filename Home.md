@@ -12,6 +12,6 @@ Detailed decomposition of the list of functions is in the mind map:
 3. Security testing
 
 ## Test Checklist: [Checklist in TestGear](https://github.com/NikaIlina/QA_project/wiki/Checklist)
-## Test Cases:
+## Test Cases: [Test Cases in TestGear](https://github.com/NikaIlina/QA_project/wiki/Examples-of-Test-Cases)
 ## Executed test plan:
 ## Bugs:
