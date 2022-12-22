@@ -1,4 +1,4 @@
-### Final Project of Masa QA Course
+# Final Project of Masa QA Course
 
 ## Software under testing (SUT):
 
