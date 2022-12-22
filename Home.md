@@ -14,4 +14,4 @@ Detailed decomposition of the list of functions is in the mind map:
 ## Test Checklist:
 ## Test Cases:
 ## Executed test plan:
-## Bugs
+## Bugs:
