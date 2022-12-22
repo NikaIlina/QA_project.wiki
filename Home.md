@@ -13,5 +13,5 @@ Detailed decomposition of the list of functions is in the mind map:
 
 ## Test Checklist: [Checklist in TestGear](https://github.com/NikaIlina/QA_project/wiki/Checklist)
 ## Test Cases: [Examples of Test Cases in TestGear](https://github.com/NikaIlina/QA_project/wiki/Examples-of-Test-Cases)
-## Executed test plan:
+## Executed test plan: [Test Plan in TestGear](https://github.com/NikaIlina/QA_project/wiki/Test-Plan)
 ## Bugs:
