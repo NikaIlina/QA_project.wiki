@@ -5,3 +5,13 @@
 Detailed decomposition of the list of functions is in the mind map:
 
 ## The list of priority functions and components that are involved in the work:
+
+## 3 most important required types of testing:
+1. Functional testing
+2. GUI
+3. Security testing
+
+## Test Checklist:
+## Test Cases:
+## Executed test plan:
+## Bugs
