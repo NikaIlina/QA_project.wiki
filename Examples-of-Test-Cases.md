@@ -15,4 +15,4 @@ sms-code: 0000
 
 ## E2E test case:
 ![Снимок экрана 2022-12-22 в 13 36 34](https://user-images.githubusercontent.com/120678649/209126291-de074fc7-da3b-4d40-8086-31f9080ff875.png)
-![Снимок экрана 2022-12-22 в 13 36 45](https://user-images.githubusercontent.com/120678649/209126307-206c8c30-b136-48ec-b729-dca4858f02f8.png)
+![Снимок экрана 2022-12-22 в 13 38 26](https://user-images.githubusercontent.com/120678649/209126545-c6c165c6-cf0a-45b4-afce-1f3aa11aa6d6.png)
