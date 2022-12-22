@@ -1,0 +1,1 @@
+Detailed decomposition of the list of functions in the mind map:
