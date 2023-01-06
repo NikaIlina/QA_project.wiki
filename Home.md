@@ -6,16 +6,16 @@ Detailed decomposition of the list of functions is in the mind map: [MindMap](ht
 
 ## The list of priority functions and components that are involved in the work:
 
-Authorization
-User Account
-Settings
-Referral programs
-Overview
-Accounts
-Payments
-Transfers
-Statements
-Cards
+* Authorization
+* User Account
+* Settings
+* Referral programs
+* Overview
+* Accounts
+* Payments
+* Transfers
+* Statements
+* Cards
 
 
 ## 3 most important required types of testing:
